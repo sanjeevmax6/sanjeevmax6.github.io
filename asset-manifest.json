@@ -1,19 +1,20 @@
 {
   "files": {
     "main.css": "/static/css/main.6c9fe127.css",
-    "main.js": "/static/js/main.646d7583.js",
+    "main.js": "/static/js/main.14f04813.js",
     "static/js/787.1ed0c42c.chunk.js": "/static/js/787.1ed0c42c.chunk.js",
     "static/media/Sanjeev_pose.png": "/static/media/Sanjeev_pose.94b099eb48aff36bc9ca.png",
     "static/media/iitKharagpurLogo.png": "/static/media/iitKharagpurLogo.740898ae3fa8b64a0840.png",
     "static/media/nokiaLogo.png": "/static/media/nokiaLogo.bf7fe8b217fb69448982.png",
     "static/media/iitMadrasLogo.png": "/static/media/iitMadrasLogo.0c8e407e3efea2ce1ae0.png",
     "index.html": "/index.html",
+    "static/media/nyisoLogo.svg": "/static/media/nyisoLogo.a8fec0a7731c150e16b2bc0bce2ebe7e.svg",
     "main.6c9fe127.css.map": "/static/css/main.6c9fe127.css.map",
-    "main.646d7583.js.map": "/static/js/main.646d7583.js.map",
+    "main.14f04813.js.map": "/static/js/main.14f04813.js.map",
     "787.1ed0c42c.chunk.js.map": "/static/js/787.1ed0c42c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.6c9fe127.css",
-    "static/js/main.646d7583.js"
+    "static/js/main.14f04813.js"
   ]
 }
