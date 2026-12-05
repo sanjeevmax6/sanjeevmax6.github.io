@@ -5,18 +5,17 @@ import {
   FaEnvelope,
   FaExternalLinkAlt,
   FaNodeJs,
-  FaFire,
   FaDocker,
-  FaGitAlt,
   FaAws,
-  FaLink
+  FaLink,
+  FaRobot,
+  FaPlug,
+  FaJava
 } from "react-icons/fa";
 import { CgCPlusPlus } from "react-icons/cg";
 import { DiPython } from "react-icons/di";
 import {
-  SiMysql,
   SiDart,
-  SiTensorflow,
   SiReact,
   SiFlask,
   SiTypescript,
@@ -28,14 +27,19 @@ import {
   SiRedis,
   SiDatadog,
   SiApacheairflow,
-  SiJira,
   SiJenkins,
   SiLinux,
   SiKubernetes,
-  SiPostman
+  SiTerraform,
+  SiHelm,
+  SiArgo,
+  SiOpensearch,
+  SiFluentbit,
+  SiPytorch
 } from "react-icons/si";
 import { TbBrandNextjs } from "react-icons/tb";
 import heroImage from "../Assets/Sanjeev_pose.png";
+import nyisoLogo from "../Assets/company-logos/nyisoLogo.svg";
 import nokiaLogo from "../Assets/company-logos/nokiaLogo.png";
 import skillzLogo from "../Assets/company-logos/skillzLogo.jpeg";
 import spiderLogo from "../Assets/company-logos/spiderLogo.jpeg";
@@ -59,27 +63,33 @@ const skillTree = {
       label: "Software Engineering",
       groups: [
         {
-          label: "Frontend & Mobile",
+          label: "Languages",
           items: [
+            { name: "Python", icon: <DiPython /> },
             { name: "TypeScript", icon: <SiTypescript /> },
-            { name: "React", icon: <SiReact /> },
-            { name: "Next.js", icon: <TbBrandNextjs /> },
-            { name: "Flutter", icon: <SiDart /> },
+            { name: "C++", icon: <CgCPlusPlus /> }
           ]
         },
         {
-          label: "Backend & Systems",
+          label: "Frontend & Mobile",
           items: [
+            { name: "React", icon: <SiReact /> },
+            { name: "Next.js", icon: <TbBrandNextjs /> },
+            { name: "Flutter", icon: <SiDart /> }
+          ]
+        },
+        {
+          label: "Backend & Data",
+          items: [
+            { name: "Java", icon: <FaJava /> },
             { name: "Node.js", icon: <FaNodeJs /> },
             { name: "Express", icon: <SiExpress /> },
             { name: "Flask", icon: <SiFlask /> },
             { name: "GraphQL", icon: <SiGraphql /> },
             { name: "Socket.io", icon: <SiSocketdotio /> },
-            { name: "MongoDB", icon: <SiMongodb /> },
             { name: "PostgreSQL", icon: <SiPostgresql /> },
-            { name: "MySQL", icon: <SiMysql /> },
-            { name: "Redis", icon: <SiRedis /> },
-            { name: "C++", icon: <CgCPlusPlus /> }
+            { name: "MongoDB", icon: <SiMongodb /> },
+            { name: "Redis", icon: <SiRedis /> }
           ]
         }
       ]
@@ -88,27 +98,29 @@ const skillTree = {
       label: "AI, Data & Infra",
       groups: [
         {
-          label: "ML & Data Science",
+          label: "AI & Agents",
           items: [
-            { name: "Python", icon: <DiPython /> },
-            { name: "TensorFlow", icon: <SiTensorflow /> },
-            { name: "LangChain", icon: <FaLink /> }
+            { name: "Bedrock AgentCore", icon: <FaRobot /> },
+            { name: "MCP", icon: <FaPlug /> },
+            { name: "LangChain", icon: <FaLink /> },
+            { name: "PyTorch", icon: <SiPytorch /> }
           ]
         },
         {
-          label: "Cloud, DevOps & Tooling",
+          label: "Cloud, DevOps & Observability",
           items: [
             { name: "AWS", icon: <FaAws /> },
-            { name: "Firebase", icon: <FaFire /> },
-            { name: "Docker", icon: <FaDocker /> },
             { name: "Kubernetes", icon: <SiKubernetes /> },
+            { name: "Docker", icon: <FaDocker /> },
+            { name: "Terraform", icon: <SiTerraform /> },
+            { name: "Helm", icon: <SiHelm /> },
+            { name: "ArgoCD", icon: <SiArgo /> },
             { name: "Jenkins", icon: <SiJenkins /> },
             { name: "Airflow", icon: <SiApacheairflow /> },
+            { name: "OpenSearch", icon: <SiOpensearch /> },
+            { name: "FluentBit", icon: <SiFluentbit /> },
             { name: "Datadog", icon: <SiDatadog /> },
-            { name: "Git", icon: <FaGitAlt /> },
-            { name: "Jira", icon: <SiJira /> },
-            { name: "Postman", icon: <SiPostman /> },
-            { name: "Linux", icon: <SiLinux /> },
+            { name: "Linux", icon: <SiLinux /> }
           ]
         }
       ]
@@ -140,11 +152,10 @@ const SKILL_CATEGORY_BY_NAME = {
   TypeScript: "Languages",
   Python: "Languages",
   "C++": "Languages",
-  HTML5: "Frontend",
-  CSS3: "Frontend",
   React: "Frontend",
   "Next.js": "Frontend",
   Flutter: "Frontend",
+  Java: "Backend",
   "Node.js": "Backend",
   Express: "Backend",
   Flask: "Backend",
@@ -152,20 +163,22 @@ const SKILL_CATEGORY_BY_NAME = {
   "Socket.io": "Backend",
   MongoDB: "Databases",
   PostgreSQL: "Databases",
-  MySQL: "Databases",
   Redis: "Databases",
-  TensorFlow: "AI/ML",
+  "Bedrock AgentCore": "AI/ML",
+  MCP: "AI/ML",
   LangChain: "AI/ML",
+  PyTorch: "AI/ML",
   AWS: "Cloud & DevOps",
-  Firebase: "Cloud & DevOps",
   Docker: "Cloud & DevOps",
   Kubernetes: "Cloud & DevOps",
+  Terraform: "Cloud & DevOps",
+  Helm: "Cloud & DevOps",
+  ArgoCD: "Cloud & DevOps",
   Jenkins: "Cloud & DevOps",
   Airflow: "Cloud & DevOps",
+  OpenSearch: "Tooling",
+  FluentBit: "Tooling",
   Datadog: "Tooling",
-  Git: "Tooling",
-  Jira: "Tooling",
-  Postman: "Tooling",
   Linux: "Systems"
 };
 
@@ -214,17 +227,20 @@ const orderSkillsByCategory = (skills) => {
 
 const getSkillBand = (skillName) => {
   const languageSkills = new Set(["TypeScript", "Python", "C++"]);
+  // Band sizes must stay 3 / 12 / 16 so each band fills whole levels of the tree (1+2, 4+8, 16).
   const backendFrontendSkills = new Set([
-    "HTML5",
-    "CSS3",
     "React",
     "Next.js",
     "Flutter",
+    "Java",
     "Node.js",
     "Express",
     "Flask",
     "GraphQL",
-    "Socket.io"
+    "Socket.io",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis"
   ]);
 
   if (languageSkills.has(skillName)) return 0;
@@ -346,7 +362,7 @@ const getResponsiveTreeSizing = ({ viewportWidth, maxWidth, leafCount, depth }) 
 
 const getLevelBandLabel = (depth) => {
   if (depth <= 1) return LEVEL_BAND_LABELS.top;
-  if (depth === 2) return LEVEL_BAND_LABELS.middle;
+  if (depth <= 3) return LEVEL_BAND_LABELS.middle;
   return LEVEL_BAND_LABELS.lower;
 };
 
@@ -642,6 +658,7 @@ const projects = [
 ];
 
 const companyLogos = {
+  NYISO: nyisoLogo,
   Nokia: nokiaLogo,
   Skillz: skillzLogo,
   "Spider R&D": spiderLogo,
@@ -676,7 +693,7 @@ const experiences = [
     )
   },
   {
-    role: "Software Engineer, Fullstack",
+    role: "Fullstack Software Engineering Intern",
     org: "Skillz",
     duration: "6 months",
     text: (
