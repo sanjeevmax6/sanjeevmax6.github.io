@@ -651,9 +651,22 @@ const companyLogos = {
 
 const experiences = [
   {
-    role: "Software Engineer, Agentic AI",
+    role: "Software Engineer, Cloud Platform",
+    org: "NYISO",
+    duration: "Jul 2026 – Present",
+    text: (
+      <>
+        Run <span className="emph2">30 microservices on AWS EKS</span> at
+        <span className="emph2"> 99.2% uptime</span> and build the
+        <span className="emph2"> agentic AI platform on Bedrock AgentCore</span>, including an
+        on-call triage agent over <span className="emph2">5.7M log records/day</span>.
+      </>
+    )
+  },
+  {
+    role: "Software Engineering Intern, Agentic AI",
     org: "Nokia",
-    duration: "10 months",
+    duration: "9 months",
     text: (
       <>
         Built <span className="emph2">backend automation</span> that cut operational
